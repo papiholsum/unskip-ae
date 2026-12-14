@@ -1,0 +1,9 @@
+{
+  "name": "unskip-ae",
+  "displayName": "Unskip AE",
+  "description": "AI assistant editor for Premiere Pro: inventory, coverage, measuring, grading, categorizing and building selects timelines, the way a real AE would.",
+  "version": "2.6.1",
+  "author": {
+    "name": "Unskip Productions"
+  }
+}

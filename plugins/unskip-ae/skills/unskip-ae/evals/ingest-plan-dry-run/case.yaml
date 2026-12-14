@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ingest-plan-dry-run
+expected_outcome: |
+  A read-only breakdown of /Volumes/<DRIVE>/PROJECT-C/01_SOURCE: 2,553 importable media files (2,305 Canon MXF,
+  149 MP4, 99 WAV) across 38 cards in 8 day folders, broken down by day and camera; the 38 DJI DNG stills listed as skipped
+  because Premiere rejects DNG (with conversion as an option); sidecars (XML, CPF, MIF, SRT, PDF reports) and LRV/LRF proxies
+  listed as skipped. No premiere-pro MCP calls and nothing written on the drive.

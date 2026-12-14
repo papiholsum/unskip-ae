@@ -1,0 +1,347 @@
+{
+  "_about": "Controlled vocabularies shared by reference shot logs, AE selects and soundbite tags. One source of truth: briefs, validators and the aggregator all read these lists. Add values here (and note it in learnings.md) instead of improvising new labels in a log.",
+  "shotlog_columns": [
+    "shot",
+    "start_tc",
+    "dur_s",
+    "act",
+    "category",
+    "size",
+    "subject",
+    "camera",
+    "motion",
+    "technique",
+    "text_on_screen",
+    "notes"
+  ],
+  "act": [
+    "DISRUPTION",
+    "STRUGGLE",
+    "SHIFT",
+    "PROOF",
+    "IDENTITY",
+    "CTA",
+    "OTHER"
+  ],
+  "category": [
+    "EMOTIONAL",
+    "MOVEMENT",
+    "PARTICIPATION",
+    "CINEMATIC",
+    "ATMOSPHERE",
+    "PEOPLE",
+    "FILLER",
+    "GRAPHIC",
+    "BLACK"
+  ],
+  "category_meaning": {
+    "EMOTIONAL": "playbook 1. Emotional Moments: cheering, crying, laughing, high fives, hugs, intense focus or connection",
+    "MOVEMENT": "playbook 2. Movement and Transitions: arrivals, walking, entering rooms, stage walkouts, crowd movement",
+    "PARTICIPATION": "playbook 3. Participation and Engagement: note-taking, interactions, networking, engaging with content",
+    "CINEMATIC": "playbook 4. Cinematic / Directed: hero shots, slow motion, silhouettes, directed moments",
+    "ATMOSPHERE": "playbook 5. Atmosphere: city, venue exteriors, branding, registration, empty room setups",
+    "PEOPLE": "playbook 6. People: speakers, attendees, staff, group moments (includes interviews on camera)",
+    "FILLER": "playbook 7. Visual Filler and Coverage: details, textures, screens, small visual elements",
+    "GRAPHIC": "added: title cards, logos, text plates (edit-side only)",
+    "BLACK": "added: black frames / dips (edit-side only)"
+  },
+  "size": [
+    "EWS",
+    "WS",
+    "MS",
+    "MCU",
+    "CU",
+    "ECU",
+    "N/A"
+  ],
+  "subject": [
+    "stage-speaker",
+    "stage-wide",
+    "crowd-wide",
+    "crowd-close",
+    "attendee",
+    "attendee-group",
+    "interview",
+    "venue-ext",
+    "venue-int",
+    "city-location",
+    "nature-landscape",
+    "detail-object",
+    "brand-signage",
+    "backstage-staff",
+    "screen-slide",
+    "graphic",
+    "black"
+  ],
+  "camera": [
+    "drone",
+    "gimbal",
+    "handheld",
+    "tripod",
+    "slider-dolly",
+    "jib-crane",
+    "pov-360",
+    "phone",
+    "screen-capture",
+    "unknown"
+  ],
+  "motion": [
+    "static",
+    "push-in",
+    "pull-out",
+    "pan",
+    "tilt",
+    "track/follow",
+    "orbit",
+    "reveal",
+    "whip",
+    "unknown"
+  ],
+  "technique": [
+    "slowmo",
+    "slowmo?",
+    "silhouette",
+    "backlight-flare",
+    "shallow-dof",
+    "rack-focus",
+    "dissolve",
+    "flash/dip",
+    "match-cut",
+    "split-screen",
+    "freeze",
+    "speed-ramp",
+    "speed-ramp?",
+    "lens-whack/flare",
+    "light-leak",
+    "vignette",
+    "text-overlay",
+    "b&w",
+    "archival",
+    "vfx"
+  ],
+  "selects_columns": [
+    "select_id",
+    "day",
+    "camera",
+    "card",
+    "clip",
+    "t_in",
+    "t_out",
+    "src_tc_in",
+    "category",
+    "category_2",
+    "size",
+    "subject",
+    "camera_move",
+    "motion",
+    "technique",
+    "rating",
+    "act_fit",
+    "flags",
+    "orientation",
+    "notes"
+  ],
+  "selects_optional_columns": [
+    "speed",
+    "rotation",
+    "themes",
+    "hfr_action",
+    "edge_action",
+    "people"
+  ],
+  "selects_rating": [
+    "3",
+    "2",
+    "1"
+  ],
+  "selects_flags": [
+    "emotional-peak",
+    "hug",
+    "tears",
+    "ovation",
+    "ritual",
+    "spectacle",
+    "group-photo",
+    "host-moment",
+    "spontaneous",
+    "graphic-plate",
+    "spot-select",
+    "pre-post-pair",
+    "protagonist",
+    "sync-point",
+    "tech-issue"
+  ],
+  "orientation": [
+    "landscape",
+    "vertical-rotated",
+    "vertical-native"
+  ],
+  "soundbite_columns": [
+    "bite_id",
+    "day",
+    "camera",
+    "card",
+    "clip",
+    "t_in",
+    "t_out",
+    "src_tc_in",
+    "speaker_role",
+    "speaker_label",
+    "on_camera",
+    "text",
+    "act",
+    "type",
+    "strength",
+    "anchor",
+    "three_q",
+    "standalone",
+    "audio",
+    "notes"
+  ],
+  "soundbite_act": [
+    "DISRUPTION",
+    "STRUGGLE",
+    "SHIFT",
+    "PROOF",
+    "IDENTITY",
+    "CTA",
+    "NONE"
+  ],
+  "soundbite_type": {
+    "DISRUPTION": [
+      "stakes",
+      "thesis",
+      "why-here",
+      "metaphor",
+      "question"
+    ],
+    "STRUGGLE": [
+      "confession",
+      "before-state",
+      "isolation",
+      "doubt",
+      "personal-story"
+    ],
+    "SHIFT": [
+      "decision",
+      "reframe",
+      "realization",
+      "q-and-a",
+      "turning-point"
+    ],
+    "PROOF": [
+      "mechanism",
+      "framework-named",
+      "result",
+      "scale-claim",
+      "experience",
+      "chant",
+      "call-response",
+      "ritual"
+    ],
+    "IDENTITY": [
+      "identity-answer",
+      "belonging",
+      "legacy",
+      "gratitude",
+      "sign-off",
+      "commitment"
+    ],
+    "CTA": [
+      "invite",
+      "apply",
+      "date-place"
+    ],
+    "NONE": [
+      "logistics",
+      "banter",
+      "unclear"
+    ]
+  },
+  "speaker_role": [
+    "host",
+    "stage-speaker",
+    "attendee-interview",
+    "attendee-candid",
+    "staff",
+    "family",
+    "crowd",
+    "performer",
+    "unknown"
+  ],
+  "strength": [
+    "A",
+    "B",
+    "C"
+  ],
+  "three_q": [
+    "changes-feel",
+    "key-transformation",
+    "would-lose-impact"
+  ],
+  "audio": [
+    "clean",
+    "usable",
+    "poor"
+  ],
+  "marker_colors_proposed": {
+    "_status": "PROPOSAL, not yet confirmed by the editor. Confirm before writing markers into Premiere.",
+    "Red": "anchor candidate (any act)",
+    "Orange": "emotional moment (hug, tears, ovation, peak)",
+    "Yellow": "DISRUPTION line (stakes, thesis, why-here)",
+    "Blue": "STRUGGLE line",
+    "Cyan": "SHIFT line",
+    "Green": "PROOF (mechanism, result, scale, chant)",
+    "Purple": "IDENTITY line (belonging, legacy, sign-off)",
+    "White": "technical (sync point, bad audio, focus, NG)"
+  },
+  "selects_marker_colors": {
+    "_status": "RETIRED 2026-12-11 (v2.1.0): was the day-1 category proposal; replaced by grade_clip_labels + state_markers.",
+    "3-star hero": "Red",
+    "EMOTIONAL": "Orange",
+    "MOVEMENT": "Yellow",
+    "PARTICIPATION": "Green",
+    "CINEMATIC": "Purple",
+    "ATMOSPHERE": "Cyan",
+    "PEOPLE": "Blue",
+    "FILLER": "White"
+  },
+  "selects_clip_labels": {
+    "EMOTIONAL": "Mango",
+    "MOVEMENT": "Yellow",
+    "PARTICIPATION": "Forest",
+    "CINEMATIC": "Purple",
+    "ATMOSPHERE": "Caribbean",
+    "PEOPLE": "Blue",
+    "FILLER": "Tan",
+    "_status": "RETIRED 2026-12-11 (v2.1.0): was the day-1 category proposal; replaced by grade_clip_labels."
+  },
+  "grade_clip_labels": {
+    "_status": "DEFAULT, chosen by the editor 2026-12-11 (ORG-4). The AE studies' recommendation: neither studied AE used grade colours (STUDY-A: shifting sorting aid; STUDY-B: colour by camera). Colour = grade only; category goes in bins and clip names. Used by build_selects_reel.py / build_theme_timelines.py on cut clips (v2.3.0: no markers).",
+    "3": "Green",
+    "2": "Yellow",
+    "1": "Rose",
+    "not selected": "default (no label)"
+  },
+  "state_markers": {
+    "_status": "ONLY IF THE EDITOR ASKS FOR MARKERS (v2.3.0: this editor wants none; states go in the read-me list). States go in markers named for the state, never in label colour. selects_to_markers.py / build_*.py --markers colour select markers Blue = hero note, Red = problem (tech-issue), else White; Green is reserved for sound.",
+    "names": [
+      "keep whole",
+      "audio only",
+      "needs sync",
+      "placed, not verified",
+      "needs a listen",
+      "misfiled",
+      "sync checked, +N ms",
+      "not synced: <why>",
+      "REVIEWED <YYMMDD>: <n> of <N> selected",
+      "REVIEWED <YYMMDD>: no selects: <reason>",
+      "BEAT <grade>: <what happens>"
+    ],
+    "marker_colors (provisional: STUDY-A)": {
+      "Red": "problem",
+      "Green": "sound",
+      "Blue": "hero note"
+    }
+  }
+}

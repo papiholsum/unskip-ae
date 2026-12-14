@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Unskip AE: the AI assistant editor for Premiere Pro">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16181D"/>
+      <stop offset="1" stop-color="#0B0C0F"/>
+    </linearGradient>
+    <linearGradient id="mg" gradientUnits="userSpaceOnUse" x1="430" y1="0" x2="780" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.5" stop-color="#444"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="tl" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="420"><rect width="1280" height="420" fill="url(#mg)"/></mask>
+    <clipPath id="frame"><rect width="1280" height="420" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+  <rect width="1280" height="420" fill="url(#bg)"/>
+
+  <g mask="url(#tl)">
+  <!-- ruler -->
+  <g stroke="#2C2F37" stroke-width="1">
+    <line x1="440" y1="96" x2="1240" y2="96"/>
+    <line x1="460" y1="88" x2="460" y2="96"/><line x1="540" y1="91" x2="540" y2="96"/><line x1="620" y1="88" x2="620" y2="96"/>
+    <line x1="700" y1="91" x2="700" y2="96"/><line x1="780" y1="88" x2="780" y2="96"/><line x1="860" y1="91" x2="860" y2="96"/>
+    <line x1="940" y1="88" x2="940" y2="96"/><line x1="1020" y1="91" x2="1020" y2="96"/><line x1="1100" y1="88" x2="1100" y2="96"/>
+    <line x1="1180" y1="91" x2="1180" y2="96"/>
+  </g>
+  <g font-family="SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#4B505C">
+    <text x="783" y="84">00:00:09:00</text><text x="943" y="84">00:00:13:12</text><text x="1103" y="84">00:00:18:00</text>
+  </g>
+
+  <!-- V3 -->
+  <rect x="460" y="112" width="90" height="38" rx="5" fill="#4A4790"/>
+  <rect x="556" y="112" width="60" height="38" rx="5" fill="#3DBB6A"/>
+  <rect x="622" y="112" width="120" height="38" rx="5" fill="#4A4790"/>
+  <rect x="748" y="112" width="70" height="38" rx="5" fill="#E6B422"/>
+  <rect x="824" y="112" width="150" height="38" rx="5" fill="#4A4790"/>
+  <rect x="980" y="112" width="80" height="38" rx="5" fill="#E0718F"/>
+  <rect x="1066" y="112" width="170" height="38" rx="5" fill="#4A4790"/>
+  <!-- V2 -->
+  <rect x="440" y="158" width="140" height="38" rx="5" fill="#4A4790"/>
+  <rect x="586" y="158" width="80" height="38" rx="5" fill="#E6B422"/>
+  <rect x="672" y="158" width="50" height="38" rx="5" fill="#3DBB6A"/>
+  <rect x="728" y="158" width="180" height="38" rx="5" fill="#4A4790"/>
+  <rect x="914" y="158" width="90" height="38" rx="5" fill="#E6B422"/>
+  <rect x="1010" y="158" width="110" height="38" rx="5" fill="#4A4790"/>
+  <rect x="1126" y="158" width="110" height="38" rx="5" fill="#E0718F"/>
+  <!-- V1 -->
+  <rect x="450" y="204" width="70" height="38" rx="5" fill="#E0718F"/>
+  <rect x="526" y="204" width="160" height="38" rx="5" fill="#4A4790"/>
+  <rect x="692" y="204" width="90" height="38" rx="5" fill="#3DBB6A"/>
+  <rect x="788" y="204" width="60" height="38" rx="5" fill="#E6B422"/>
+  <rect x="854" y="204" width="130" height="38" rx="5" fill="#4A4790"/>
+  <rect x="990" y="204" width="70" height="38" rx="5" fill="#3DBB6A"/>
+  <rect x="1066" y="204" width="170" height="38" rx="5" fill="#4A4790"/>
+
+  <!-- audio -->
+  <rect x="440" y="258" width="796" height="30" rx="5" fill="#1D5654"/>
+  <rect x="440" y="294" width="796" height="30" rx="5" fill="#1D5654"/>
+  <g stroke="#3FA39F" stroke-width="2" stroke-linecap="round">
+    <path d="M452 273v-4v8M462 273v-8v16M472 273v-3v6M482 273v-10v20M492 273v-6v12M502 273v-2v4M512 273v-9v18M522 273v-5v10M532 273v-11v22M542 273v-4v8M552 273v-7v14M562 273v-3v6M572 273v-8v16M582 273v-5v10M592 273v-10v20M602 273v-4v8M612 273v-6v12M622 273v-2v4M632 273v-9v18M642 273v-5v10M652 273v-7v14M662 273v-11v22M672 273v-4v8M682 273v-6v12M692 273v-3v6M702 273v-8v16M712 273v-10v20M722 273v-5v10M732 273v-7v14M742 273v-3v6M752 273v-9v18M762 273v-6v12M772 273v-4v8M782 273v-11v22M792 273v-5v10M802 273v-8v16M812 273v-3v6M822 273v-7v14M832 273v-10v20M842 273v-4v8M852 273v-6v12M862 273v-9v18M872 273v-2v4M882 273v-8v16M892 273v-5v10M902 273v-11v22M912 273v-4v8M922 273v-7v14M932 273v-3v6M942 273v-9v18M952 273v-6v12M962 273v-10v20M972 273v-4v8M982 273v-7v14M992 273v-2v4M1002 273v-8v16M1012 273v-5v10M1022 273v-11v22M1032 273v-6v12M1042 273v-3v6M1052 273v-9v18M1062 273v-4v8M1072 273v-7v14M1082 273v-10v20M1092 273v-5v10M1102 273v-3v6M1112 273v-8v16M1122 273v-6v12M1132 273v-11v22M1142 273v-4v8M1152 273v-7v14M1162 273v-2v4M1172 273v-9v18M1182 273v-5v10M1192 273v-8v16M1202 273v-4v8M1212 273v-6v12M1222 273v-3v6"/>
+    <path d="M452 309v-3v6M462 309v-6v12M472 309v-9v18M482 309v-4v8M492 309v-7v14M502 309v-10v20M512 309v-3v6M522 309v-8v16M532 309v-5v10M542 309v-11v22M552 309v-4v8M562 309v-6v12M572 309v-2v4M582 309v-9v18M592 309v-5v10M602 309v-7v14M612 309v-10v20M622 309v-4v8M632 309v-6v12M642 309v-3v6M652 309v-8v16M662 309v-5v10M672 309v-11v22M682 309v-4v8M692 309v-7v14M702 309v-2v4M712 309v-9v18M722 309v-6v12M732 309v-10v20M742 309v-4v8M752 309v-7v14M762 309v-3v6M772 309v-8v16M782 309v-5v10M792 309v-11v22M802 309v-4v8M812 309v-6v12M822 309v-9v18M832 309v-2v4M842 309v-8v16M852 309v-5v10M862 309v-10v20M872 309v-4v8M882 309v-7v14M892 309v-3v6M902 309v-9v18M912 309v-6v12M922 309v-11v22M932 309v-4v8M942 309v-7v14M952 309v-2v4M962 309v-8v16M972 309v-5v10M982 309v-10v20M992 309v-6v12M1002 309v-3v6M1012 309v-9v18M1022 309v-4v8M1032 309v-7v14M1042 309v-11v22M1052 309v-5v10M1062 309v-3v6M1072 309v-8v16M1082 309v-6v12M1092 309v-10v20M1102 309v-4v8M1112 309v-7v14M1122 309v-2v4M1132 309v-9v18M1142 309v-5v10M1152 309v-8v16M1162 309v-4v8M1172 309v-6v12M1182 309v-11v22M1192 309v-3v6M1202 309v-7v14M1212 309v-5v10M1222 309v-2v4"/>
+  </g>
+
+  <!-- playhead -->
+  <line x1="880" y1="98" x2="880" y2="332" stroke="#FF453A" stroke-width="2"/>
+  <path d="M871 86h18v8l-9 8l-9-8z" fill="#FF453A"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="62" y="176" font-size="78" font-weight="800" fill="#F5F6F8" letter-spacing="-2">Unskip AE</text>
+    <text x="66" y="220" font-size="24" font-weight="500" fill="#B4BAC6">The AI assistant editor for Premiere Pro</text>
+    <text x="66" y="258" font-family="SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#6B7280" letter-spacing="2.5">ORGANIZE · MEASURE · GRADE · BUILD</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#C9CED8">
+    <rect x="66" y="298" width="14" height="14" rx="3" fill="#3DBB6A"/><text x="88" y="310">Hero</text>
+    <rect x="148" y="298" width="14" height="14" rx="3" fill="#E6B422"/><text x="170" y="310">Strong</text>
+    <rect x="246" y="298" width="14" height="14" rx="3" fill="#E0718F"/><text x="268" y="310">Backup</text>
+  </g>
+
+  <text x="64" y="384" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4B505C">A Claude Code plugin by Unskip Productions · 130 Films</text>
+  </g>
+</svg>

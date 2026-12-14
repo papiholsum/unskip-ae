@@ -1,0 +1,21 @@
+# Never commit per-machine data, models or project data
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+models/
+*.pt
+*.onnx
+*.bin
+*.ggml
+hardware_profile.json
+.cache/
+**/04_AE/
+**/people/
+*.prproj
+*.mov
+*.mp4
+*.mxf
+*.r3d

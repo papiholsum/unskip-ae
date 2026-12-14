@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AE Live</title>
+<style>
+:root{--bg:#f6f5f2;--panel:#fff;--fg:#1c1c1e;--mut:#6b6b6b;--line:#e2e0db;--bar:#e9e7e2;--ok:#2e9e4f;--act:#1f6feb;--warn:#c47f00;--err:#d1242f;--q:#b9b6ae}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1b1d;--panel:#232326;--fg:#ececec;--mut:#9a9a9a;--line:#323236;--bar:#2e2e32;--ok:#4caf50;--act:#3b9cff;--warn:#f0a830;--err:#ff6b6b;--q:#55555a}}
+:root[data-theme="dark"]{--bg:#1b1b1d;--panel:#232326;--fg:#ececec;--mut:#9a9a9a;--line:#323236;--bar:#2e2e32;--ok:#4caf50;--act:#3b9cff;--warn:#f0a830;--err:#ff6b6b;--q:#55555a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+header{display:flex;align-items:center;gap:18px;padding:16px 28px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:2}
+header b{font-size:16px}nav a{color:var(--mut);text-decoration:none;margin-right:14px;font-size:14px}nav a.on{color:var(--fg);font-weight:600}
+#ago{margin-left:auto;color:var(--mut);font-size:13px}
+main{padding:24px 28px 80px;max-width:1180px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:22px}
+.job h2{font-size:18px;margin:0 8px 2px 0;display:inline}.sub{color:var(--mut);font-size:13.5px;margin:2px 0 12px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;vertical-align:3px;border:1px solid currentColor}
+.pill.running{color:var(--act)}.pill.done{color:var(--ok)}.pill.error{color:var(--err)}.pill.paused{color:var(--warn)}
+.bar{height:28px;background:var(--bar);border-radius:7px;overflow:hidden;position:relative}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--act),var(--ok));transition:width .6s}
+.pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;color:var(--fg);text-shadow:0 0 6px var(--panel)}
+.meta{color:var(--mut);font-size:13px;margin:8px 0 4px}.stale{color:var(--warn)}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}td,th{padding:6px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--mut);font-weight:500;font-size:12.5px}.det{color:var(--mut);font-size:12.5px}
+.mini{height:8px;background:var(--bar);border-radius:4px;width:150px;display:inline-block;vertical-align:middle;margin-right:8px}.mini i{display:block;height:100%;border-radius:4px;background:var(--q)}
+tr.done .mini i{background:var(--ok)}tr.active .mini i{background:var(--act);animation:p 1s infinite alternate}tr.partial .mini i,tr.skipped .mini i{background:var(--warn)}tr.error .mini i{background:var(--err)}
+tr.active td:first-child{color:var(--act);font-weight:600}.st{font-size:12.5px}tr.done .st{color:var(--ok)}tr.error .st{color:var(--err)}tr.active .st{color:var(--act)}
+@keyframes p{from{opacity:.55}to{opacity:1}}
+details{margin-top:10px}summary{cursor:pointer;color:var(--mut);font-size:13px}pre{margin:6px 0 0;font:12px/1.5 Menlo,monospace;color:var(--mut);white-space:pre-wrap}
+.empty{color:var(--mut);padding:40px 0;text-align:center}
+@media (max-width:700px){header,main{padding-left:16px;padding-right:16px}.mini{width:70px}.hide-s{display:none}}
+</style></head><body>
+<header><b>Unskip AE</b><nav><a class="on" href="index.html">Live</a><a href="study.html">Study</a></nav><span id="ago">waiting for data…</span></header>
+<main id="jobs"><div class="empty">Waiting for status…</div></main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dur=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?`${h}h ${m}m`:m?`${m}m ${String(x).padStart(2,'0')}s`:`${x}s`};
+function totals(j){const g=j.groups||[];if(g.length)return[g.reduce((a,b)=>a+(b.done||0),0),g.reduce((a,b)=>a+(b.total||0),0)];return[j.done||0,j.total||0]}
+function render(d){const now=Date.now()/1000;document.getElementById('ago').textContent='updated '+dur(now-(d.updated||now))+' ago';
+ const ids=(d.order||[]).filter(i=>d.jobs&&d.jobs[i]);
+ ids.sort((a,b)=>{const A=d.jobs[a],B=d.jobs[b];return (B.state==='running')-(A.state==='running')||(B.updated||0)-(A.updated||0)});
+ if(!ids.length){document.getElementById('jobs').innerHTML='<div class="empty">No jobs yet. Long AE tasks (imports, transcription, analysis) show up here live.</div>';return}
+ document.getElementById('jobs').innerHTML=ids.map(id=>{const j=d.jobs[id];const[dn,tt]=totals(j);const p=tt?Math.min(100,dn/tt*100):(j.state==='done'?100:0);
+  const el=(j.finished||now)-(j.started||now);let eta='';if(j.state==='running'&&dn>0&&tt>dn){eta=' · about '+dur((tt-dn)*el/dn)+' left'}
+  const stale=j.state==='running'&&now-(j.updated||now)>120?` · <span class="stale">no update for ${dur(now-j.updated)}</span>`:'';
+  const g=j.groups||[];const gd=g.filter(x=>x.state==='done').length;
+  const rows=g.map(x=>`<tr class="${esc(x.state)}"><td>${esc(x.name)}</td><td class="det hide-s">${esc(x.detail)}</td><td><span class="mini"><i style="width:${x.total?Math.min(100,x.done/x.total*100):(x.state==='done'?100:0)}%"></i></span>${x.done??0}${x.total?' / '+x.total:''}</td><td class="st">${esc(x.state==='active'?'working':x.state)}</td><td class="det">${esc(x.note)}</td></tr>`).join('');
+  const lg=(j.log||[]).slice(-8).map(([t,m])=>new Date(t*1000).toLocaleTimeString()+'  '+m).join('\n');
+  return `<section class="job"><h2>${esc(j.title)}</h2><span class="pill ${esc(j.state)}">${esc(j.state==='running'?'running':j.state)}</span>
+   <div class="sub">${esc(j.subtitle)}${j.note?' · '+esc(j.note):''}</div>
+   <div class="bar"><div class="fill" style="width:${p}%"></div><div class="pct">${dn.toLocaleString()}${tt?' / '+tt.toLocaleString():''} ${esc(j.unit)} · ${p.toFixed(1)}%</div></div>
+   <div class="meta">elapsed ${dur(el)}${eta}${g.length?` · ${gd} of ${g.length} groups done`:''}${stale}</div>
+   ${g.length?`<table><thead><tr><th>Group</th><th class="hide-s">Detail</th><th>Progress</th><th>State</th><th>Note</th></tr></thead><tbody>${rows}</tbody></table>`:''}
+   ${lg?`<details open><summary>Log</summary><pre>${esc(lg)}</pre></details>`:''}</section>`}).join('')}
+async function tick(){try{const r=await fetch('status.json?'+Date.now(),{cache:'no-store'});render(await r.json())}catch(e){document.getElementById('ago').textContent='waiting for data…'}}
+tick();setInterval(tick,2000);
+</script></body></html>

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: transcribe-tag-small-card
+expected_outcome: |
+  The Insta360 card INSTA_001 from 2026-10-03_PRE_EVENT_001 is transcribed (MP4s, with the _backup.wav duplicates skipped or
+  explicitly handled), a live progress page on 127.0.0.1 is started and its URL given, and the usable lines come back as a
+  soundbite table with clip name, in/out times, verbatim text, an act from the playbook arc (or NONE) and a grade or note on
+  usefulness, with whisper uncertainty flagged. Outputs are written outside /Volumes/<DRIVE> and no premiere-pro MCP tools are
+  called.

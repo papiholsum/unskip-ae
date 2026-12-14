@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="How a job runs: inventory, coverage, measure, grade, categorize, build, QC">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#4B505C"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="#0F1014"/>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="52" font-size="22" font-weight="700" fill="#F5F6F8">How a job runs</text>
+    <text x="40" y="78" font-size="14" fill="#7A808C">Raw footage in, finished selects timelines out. You approve at every checkpoint.</text>
+  </g>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(40,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">01</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Inventory</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Every clip, camera,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">card, day and rate</text>
+    </g>
+    <g transform="translate(215,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">02</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Coverage</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Disk vs. project,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">nothing missed</text>
+    </g>
+    <g transform="translate(390,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">03</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Measure</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Focus, shake, motion,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">audio and faces</text>
+    </g>
+    <g transform="translate(565,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">04</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Grade</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Hero, strong, backup,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">by eye and numbers</text>
+    </g>
+    <g transform="translate(740,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">05</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Categorize</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">One category per</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">select, plus people</text>
+    </g>
+    <g transform="translate(915,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#2A2D35"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#8C88D9">06</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">Build</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Stringouts, selects,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">vertical, best-of</text>
+    </g>
+    <g transform="translate(1090,104)">
+      <rect width="150" height="120" rx="12" fill="#17191F" stroke="#3DBB6A"/>
+      <text x="16" y="28" font-family="SFMono-Regular, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#3DBB6A">07</text>
+      <text x="16" y="54" font-size="17" font-weight="700" fill="#F5F6F8">QC</text>
+      <text x="16" y="78" font-size="12" fill="#9AA0AC">Frame-match cuts,</text>
+      <text x="16" y="95" font-size="12" fill="#9AA0AC">round-trip check</text>
+    </g>
+  </g>
+
+  <g stroke="#4B505C" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="192" y1="164" x2="211" y2="164"/>
+    <line x1="367" y1="164" x2="386" y2="164"/>
+    <line x1="542" y1="164" x2="561" y2="164"/>
+    <line x1="717" y1="164" x2="736" y2="164"/>
+    <line x1="892" y1="164" x2="911" y2="164"/>
+    <line x1="1067" y1="164" x2="1086" y2="164"/>
+  </g>
+
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+    <rect x="230" y="244" width="120" height="26" rx="13" fill="#2A230E" stroke="#E6B422"/>
+    <text x="290" y="261" text-anchor="middle" fill="#E6B422">You approve</text>
+    <rect x="580" y="244" width="120" height="26" rx="13" fill="#2A230E" stroke="#E6B422"/>
+    <text x="640" y="261" text-anchor="middle" fill="#E6B422">You approve</text>
+    <rect x="930" y="244" width="120" height="26" rx="13" fill="#132A1C" stroke="#3DBB6A"/>
+    <text x="990" y="261" text-anchor="middle" fill="#3DBB6A">Backup first</text>
+  </g>
+  <text x="40" y="300" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4B505C">Media files are never changed. Everything is built inside one bin: _UNSKIP AE.</text>
+</svg>

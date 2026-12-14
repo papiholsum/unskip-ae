@@ -1,0 +1,14 @@
+{
+  "name": "unskip-ae",
+  "description": "Unskip AE, the AI assistant editor for Premiere Pro, as a Claude Code plugin (public edition).",
+  "owner": {
+    "name": "Unskip Productions"
+  },
+  "plugins": [
+    {
+      "name": "unskip-ae",
+      "source": "./plugins/unskip-ae",
+      "description": "AI assistant editor for Premiere Pro: organizes, measures, grades and builds selects timelines."
+    }
+  ]
+}

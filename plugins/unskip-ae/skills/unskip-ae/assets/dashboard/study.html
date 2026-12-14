@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AE Study</title>
+<style>
+:root{--bg:#f7f6f3;--panel:#fff;--fg:#1d1d1f;--mut:#6b6b6b;--line:#e3e1dc;--acc:#1f6feb;--sel:#eaf1fd;--code:#f1efea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17181a;--panel:#1f2023;--fg:#e8e8e8;--mut:#9a9a9a;--line:#2e2f33;--acc:#58a6ff;--sel:#1d2a3d;--code:#2a2b2f}}
+:root[data-theme="dark"]{--bg:#17181a;--panel:#1f2023;--fg:#e8e8e8;--mut:#9a9a9a;--line:#2e2f33;--acc:#58a6ff;--sel:#1d2a3d;--code:#2a2b2f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+.wrap{display:grid;grid-template-columns:280px 1fr;min-height:100vh}
+nav{border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;overflow:auto;background:var(--panel)}
+nav .top{display:flex;gap:14px;align-items:baseline;margin-bottom:4px}nav .top b{font-size:15px}nav .top a{color:var(--mut);font-size:13.5px;text-decoration:none}
+nav .sub{color:var(--mut);font-size:12px;margin-bottom:10px}
+nav .grp{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin:16px 6px 6px}
+nav a.doc{display:block;padding:6px 8px;border-radius:6px;color:var(--fg);text-decoration:none;font-size:13.5px}
+nav a.doc:hover{background:var(--sel)}nav a.doc.on{background:var(--sel);color:var(--acc);font-weight:600}
+main{padding:28px 40px 80px;max-width:1080px;min-width:0}
+main img.chart{width:100%;border-radius:8px;border:1px solid var(--line);margin:4px 0 6px;background:#111}
+.cap{color:var(--mut);font-size:12px;margin:0 0 18px}
+main h1{font-size:24px;line-height:1.25}main h2{font-size:19px;margin-top:34px;padding-top:12px;border-top:1px solid var(--line)}main h3{font-size:16px}
+main table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;font-size:13px;margin:12px 0}
+main th,main td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}main th{background:var(--code)}
+main code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:12.5px}main pre{background:var(--code);padding:10px;border-radius:6px;overflow-x:auto}
+main blockquote{margin:0;padding-left:12px;border-left:3px solid var(--line);color:var(--mut)}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:18px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav><div class="top"><b>Unskip AE</b><a href="index.html">Live</a><a href="study.html" style="color:var(--fg);font-weight:600">Study</a></div>
+<div class="sub">Playbook · house style · reference library</div><div id="list"></div></nav>
+<main id="doc">Loading…</main></div>
+<script src="marked.min.js"></script>
+<script>
+let DOCS=[];
+const esc=s=>String(s).replace(/[&<]/g,c=>c=='&'?'&amp;':'&lt;');
+async function boot(){try{DOCS=await (await fetch('docs.json?'+Date.now(),{cache:'no-store'})).json()}catch(e){document.getElementById('doc').textContent='docs.json missing: run scripts/dashboard.py docs';return}
+ const list=document.getElementById('list');let g0='';
+ DOCS.forEach((d,i)=>{if(d.g!==g0){const h=document.createElement('div');h.className='grp';h.textContent=d.g;list.appendChild(h);g0=d.g}
+  const a=document.createElement('a');a.className='doc';a.href='#'+i;a.textContent=d.t;a.id='l'+i;list.appendChild(a)});
+ window.addEventListener('hashchange',show);show()}
+async function show(){if(!DOCS.length)return;const i=Math.max(0,Math.min(DOCS.length-1,parseInt(location.hash.slice(1))||0));const d=DOCS[i];
+ document.querySelectorAll('nav a.doc').forEach(a=>a.classList.toggle('on',a.id==='l'+i));
+ const m=document.getElementById('doc');m.textContent='Loading…';
+ try{const r=await fetch(encodeURI(d.f),{cache:'no-store'});if(!r.ok)throw new Error(r.status);const md=await r.text();
+  const chart=d.c?`<img class="chart" src="${encodeURI(d.c)}" alt="Pace and loudness chart for ${esc(d.t)}"><div class="cap">Short-term loudness (white), momentary (grey), speech (blue band), cuts (ticks), shots per 5 s (green bars).</div>`:'';
+  m.innerHTML=chart+(window.marked?marked.parse(md):'<pre>'+esc(md)+'</pre>');window.scrollTo(0,0);
+ }catch(e){m.textContent='Could not load '+d.f}}
+boot();
+</script></body></html>
