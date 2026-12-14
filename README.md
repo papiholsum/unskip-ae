@@ -15,8 +15,6 @@
   It organizes, measures, grades and builds clean selects timelines, the way a real assistant editor would.</b>
 </p>
 
-<p align="center"><i>Public edition: the real client projects the skill learned from are anonymized, and its private reference library is left out.</i></p>
-
 <p align="center">
   <a href="#-install">Install</a> ·
   <a href="#-set-up-everything">Set up everything</a> ·
@@ -83,14 +81,16 @@ Want the whole thing done for you? Start a new Claude Code session and paste thi
 ```text
 Set up the Unskip AE plugin on this Mac, fully, and turn on everything it needs.
 
-1. Check my Claude Code version (needs v2.1.292+). If it's older, tell me exactly what to run.
+1. Make sure the unskip-ae plugin is installed and up to date. Check `claude plugin list`:
+   - Not installed: add the marketplace papiholsum/unskip-ae and install unskip-ae. This needs Claude Code v2.1.292+; if it's older, tell me exactly what to run.
+   - Already installed: update it to the latest version with `claude plugin update unskip-ae@unskip-ae`.
+   - Either way, turn on auto-update for that marketplace.
 2. If an older unskip-ae skill exists in ~/.claude/skills/, back it up to ~/.claude/skill-backups/ and move it out, so there aren't two copies. Keep any local learnings so I can send them back.
-3. Add the marketplace papiholsum/unskip-ae, install unskip-ae, and turn on auto-update for that marketplace.
-4. Run the skill's setup in full: setup.sh, setup.sh --measure and setup.sh --people, so every tool and model is downloaded (ffmpeg, Whisper models, measurement tools, lip sync, face grouping). Tell me the disk space used.
-5. Run the hardware profile and show me the settings it chose for this Mac.
-6. Check that the Premiere Pro connector is available. If it isn't, tell me how to connect it.
-7. Run the skill's self-checks and a quick measurement test on a short sample clip.
-8. Report: installed version, auto-update on/off, tools status, hardware settings, Premiere connection, and anything that failed.
+3. Run the skill's setup in full: setup.sh, setup.sh --measure and setup.sh --people, so every tool and model is downloaded (ffmpeg, Whisper models, measurement tools, lip sync, face grouping). Tell me the disk space used.
+4. Run the hardware profile and show me the settings it chose for this Mac.
+5. Check that the Premiere Pro connector is available. If it isn't, tell me how to connect it.
+6. Run the skill's self-checks and a quick measurement test on a short sample clip.
+7. Report: whether the plugin was installed fresh or updated (and from which version), the installed version, auto-update on/off, tools status, hardware settings, Premiere connection, and anything that failed.
 ```
 
 ## 🚀 Use it
